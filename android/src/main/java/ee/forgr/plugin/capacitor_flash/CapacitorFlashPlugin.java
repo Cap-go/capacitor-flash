@@ -15,7 +15,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 @CapacitorPlugin(name = "CapacitorFlash")
 public class CapacitorFlashPlugin extends Plugin {
 
-    private final String pluginVersion = "8.0.55";
+    private final String pluginVersion = "9.0.0";
 
     private String cameraId;
     boolean isFlashStateOn = false;
