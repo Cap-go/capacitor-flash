@@ -119,6 +119,21 @@ Works in Chrome and Chromium-based browsers on mobile devices. Uses the MediaDev
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/camera-preview`](https://github.com/Cap-go/capacitor-camera-preview) ([docs](https://capgo.app/docs/plugins/camera-preview/)) — Need more than Device flashlight / torch on/off control? `@capgo/camera-preview` includes this plus Full live camera preview, photo & video recording, barcode scanning, and manual lens/exposure/zoom controls.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-barcode-scanner`](https://github.com/Cap-go/capacitor-barcode-scanner) ([docs](https://capgo.app/docs/plugins/barcode-scanner/)) — `capacitor-barcode-scanner` includes torch toggle during scanning; use `capacitor-flash` for standalone flashlight control with iOS intensity adjustment.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`isAvailable()`](#isavailable)

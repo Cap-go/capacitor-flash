@@ -1,0 +1,22 @@
+{
+  "selfRepo": "Cap-go/capacitor-flash",
+  "selfPlugin": "@capgo/capacitor-flash",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-camera-preview",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/camera-preview",
+      "role": "subset",
+      "sharedScope": [
+        "Device flashlight / torch on-off and availability checks"
+      ],
+      "outOfScope": [
+        "Camera preview session",
+        "Photo/video capture",
+        "Barcode scanning"
+      ],
+      "lastReviewedPeerSha": "d06d1c8b97ca27aae112f310a61f0df0ba9c25c3",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
