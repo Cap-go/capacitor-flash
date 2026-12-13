@@ -129,7 +129,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 ### Complementary Capgo plugins
 
 - [`@capgo/capacitor-barcode-scanner`](https://github.com/Cap-go/capacitor-barcode-scanner) ([docs](https://capgo.app/docs/plugins/barcode-scanner/)) — `capacitor-barcode-scanner` includes torch toggle during scanning; use `capacitor-flash` for standalone flashlight control with iOS intensity adjustment.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
