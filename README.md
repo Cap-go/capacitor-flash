@@ -1,5 +1,7 @@
 # Capacitor Flashlight Plugin: Torch Control for iOS, Android and Web
 
+<a id="capacitor-flash"></a>
+
 Turn the device flashlight on and off from your Capacitor app, with brightness control where the hardware allows it.
 
 `@capgo/capacitor-flash` is a Capacitor plugin for iOS, Android and Web, usable in Ionic and plain Capacitor apps.
