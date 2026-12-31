@@ -1,6 +1,10 @@
-# capacitor-flash
+# Capacitor Flashlight Plugin: Torch Control for iOS, Android and Web
+
+<a id="capacitor-flash"></a>
 
 Turn the device flashlight on and off from your Capacitor app, with brightness control where the hardware allows it.
+
+`@capgo/capacitor-flash` is a Capacitor plugin for iOS, Android and Web, usable in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_flash"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-flash" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -36,7 +40,9 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 - **Availability**: `isAvailable()` checks for a flashlight first.
 - **Platforms**: iOS, Android and Web. iOS uses AVFoundation, Android uses Camera2. Web uses the camera torch where the browser allows it.
 
-## Why Capacitor Flash?
+<a id="why-capacitor-flash"></a>
+
+## Why use this Capacitor flashlight plugin?
 
 A simple, **free**, and **lightweight** flashlight control plugin:
 
@@ -51,9 +57,11 @@ Perfect for QR scanner apps, emergency torch features, camera apps, and utility 
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/flash/
+Read the full [Capacitor Flashlight plugin documentation](https://capgo.app/docs/plugins/flash/) on the Capgo docs, or start with the [Capacitor Flash getting started guide](https://capgo.app/docs/plugins/flash/getting-started/).
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -65,20 +73,11 @@ The most complete doc is available here: https://capgo.app/docs/plugins/flash/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+Upgrading an existing app from v8? Read [Migrating from v8 to v9](#migrating-from-v8-to-v9) before you run the install command, because v9 needs Capacitor 9 installed in the same step.
 
-v9 of `@capgo/capacitor-flash` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+<a id="install"></a>
 
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-flash@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+## Install the Capacitor Flashlight plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -99,11 +98,15 @@ npm install @capgo/capacitor-flash
 npx cap sync
 ```
 
-## iOS
+<a id="ios"></a>
+
+## iOS flashlight setup
 
 Works out of the box
 
-## Android
+<a id="android"></a>
+
+## Android flashlight setup
 
 Works out of the box. No permissions are required since the `CameraManager.setTorchMode()` API (introduced in Android 6.0) does not require camera permission.
 
@@ -113,9 +116,24 @@ Optionally, you can declare the flash hardware feature in your `AndroidManifest.
 <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
 ```
 
-## Web
+<a id="web"></a>
+
+## Web torch support
 
 Works in Chrome and Chromium-based browsers on mobile devices. Uses the MediaDevices API with torch constraint. Call `isAvailable()` first to check if torch control is supported on the current browser/device.
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-flash` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-flash@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
@@ -131,7 +149,9 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-barcode-scanner`](https://github.com/Cap-go/capacitor-barcode-scanner) ([docs](https://capgo.app/docs/plugins/barcode-scanner/)) — `capacitor-barcode-scanner` includes torch toggle during scanning; use `capacitor-flash` for standalone flashlight control with iOS intensity adjustment.
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor Flashlight plugin API
 
 <docgen-index>
 
